@@ -1,0 +1,1 @@
+-- Place pour le règlement du groupe --
